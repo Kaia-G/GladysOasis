@@ -31,7 +31,7 @@ body {
     z-index: 5;
 }
 .buttons a {
-    background-color: white;
+    background-color: #8abac4;
     color: black;
     text-decoration: none;
     font-size: 36px;
@@ -58,11 +58,21 @@ body {
 }
 .picture {
     background-color: #8bbbc4;
-    padding: 30px;
+    padding: 20px;
     border-radius: 30px;
     margin-top: 20px;
 }
 .shift-right {
   display: inline-block;
   margin-left: 50px;
+}
+.container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.container img {
+    width: 700px;
+    height: auto;
+    transform: translateY(-100px);
 }
