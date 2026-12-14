@@ -4,7 +4,8 @@
 .top {
     background-color: #8abac4;
     text-align: center;
-     
+    width: 100%;
+
 }
 .font {
     font-family: Arial, Helvetica, sans-serif;
@@ -26,6 +27,16 @@ li a{
     padding: 20px;
     text-align: center;
     background-color:  #8abac4;
+    font-size: 36px;
+    background-color: #8abac4;
+    color: black;
+    text-decoration: none;
+    font-size: 36px;
+    text-align: center;
+    padding: 8px 20px;
+    border-radius: 25px;
+    width: 180px;
+    
 }
 li a:hover {
     background-color: #ffffff;
@@ -37,4 +48,16 @@ li a:hover {
 }
 .rounded-pic{
     border-radius: 15px;
+}
+.rounded-gap{
+    border-radius: 15px;
+    margin-left: 100px;
+}
+.button-space{
+    gap: 5px;
+    border-radius: 15px;
+}
+.gladis-team{
+    position: absolute;
+    top: -1px;
 }
