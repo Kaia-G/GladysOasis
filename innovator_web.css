@@ -5,12 +5,16 @@ body {
     color: black;}
 .top-bar {
     background-color: #8bbbc4;
-    height: 20px;
+    height: 40px;
     width: 100%;
     position: fixed;
     top: 0;
     left: 0;
     z-index: 10;
+    text-align: center;
+    font-weight: 200;
+    font-size: 30px;
+    
 }
 .logo {
     position: fixed;
@@ -31,7 +35,7 @@ body {
     z-index: 5;
 }
 .buttons a {
-    background-color: #8abac4;
+    background-color: #ffffff;
     color: black;
     text-decoration: none;
     font-size: 36px;
@@ -75,4 +79,22 @@ body {
     width: 700px;
     height: auto;
     transform: translateY(-100px);
+}
+.ul {
+    color: black;
+  display: flex;
+  flex-direction: column;
+  gap: 10 px;
+  border-radius: 15px;
+  background-color: #ffffff;
+}
+.top-right-logo {
+  position: fixed;      /* Keeps it in the corner even when scrolling (use 'absolute' if you want it to scroll away) */
+  top: 20px;            /* Distance from the top edge */
+  right: 20px;          /* Distance from the right edge */
+  width: 60px;          /* Makes it smaller—adjust this number to your liking */
+  height: 60px;         /* Keeps it a uniform square */
+  border-radius: 50%;   /* Ensures the image stays a perfect circle */
+  object-fit: cover;    /* Prevents the image from stretching or squishing */
+  z-index: 1000;        /* Keeps the logo on top of other elements */
 }
