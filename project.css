@@ -84,3 +84,10 @@ li a:hover {
     text-align: center;
     margin-left: 50px;
 }
+.center-img {
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;          
+  }
+
