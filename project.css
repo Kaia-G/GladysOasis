@@ -90,4 +90,133 @@ li a:hover {
     align-items: center;
     height: 400px;          
   }
-
+ body {
+    background-color: #c9f1fa;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: black;}
+.top-bar {
+    background-color: #8bbbc4;
+    height: 40px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    text-align: center;
+    font-weight: 200;
+    font-size: 30px;
+    
+}
+.logo {
+    position: fixed;
+    top: 0;
+    right: 85px;
+    width: 220px;
+    height: 180px;
+    object-fit: contain;
+    z-index: 11;
+}
+.buttons {
+    position: absolute;
+    top: 60px;
+    left: 72px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 5;
+}
+.buttons a {
+    background-color: #ffffff;
+    color: black;
+    text-decoration: none;
+    font-size: 36px;
+    text-align: center;
+    padding: 8px 20px;
+    border-radius: 25px;
+    width: 180px;
+}
+.main-title {
+    font-family: Georgia, serif;
+    font-size: 100px;
+    text-align: center;
+    margin-top: 165px;
+    line-height: 1.2;
+}
+.content {
+    display: flex;
+    align-items: flex-start;
+    gap: 100px;
+    margin: 55px 60px 60px;
+    scroll-margin-top: 200px;
+}
+.picture {
+    background-color: #8bbbc4;
+    padding: 20px;
+    border-radius: 30px;
+    margin-top: 20px;
+}
+.shift-right {
+  display: inline-block;
+  margin-left: 600px;
+  position: relative;
+  top: -140px;
+}
+.container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.container img {
+    width: 700px;
+    height: auto;
+    transform: translateY(-100px);
+}
+.ul {
+    color: black;
+  display: flex;
+  flex-direction: column;
+  gap: 10 px;
+  border-radius: 15px;
+  background-color: #ffffff;
+}
+.top-right-logo {
+  position: fixed;      
+  top: 20px;           
+  right: 20px;          
+  width: 60px;          
+  height: 60px;        
+  border-radius: 50%;  
+  object-fit: cover;   
+  z-index: 1000;       
+}
+.gladys-logo{
+    margin-left: 300px;
+    position: relative;
+    top: -200px;
+    
+}
+.shift-left{
+    margin-right: 300px;
+}
+.image-left{
+    position: relative;
+    left: -50px;
+    top: -100px;
+    border-radius: 30px;
+}
+.text-left{
+    position: relative;
+    left: -25px;
+    top: -100px;
+}
+.boot{
+    text-align: center;
+} 
+ .top-right-img {
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin-top:50px;
+    margin-right:50px;
+ }
